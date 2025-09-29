@@ -1,0 +1,7 @@
+../modules/motor_driver/Src/motor_driver.c:5:16:calculate_checksum	2
+../modules/motor_driver/Src/motor_driver.c:12:13:parse_motor_packet	1
+../modules/motor_driver/Src/motor_driver.c:17:6:MotorDriver_Init	1
+../modules/motor_driver/Src/motor_driver.c:28:6:MotorDriver_Process	4
+../modules/motor_driver/Src/motor_driver.c:51:6:MotorDriver_GetData	2
+../modules/motor_driver/Src/motor_driver.c:59:6:MotorDriver_IsCommunicationOK	1
+../modules/motor_driver/Src/motor_driver.c:65:6:MotorDriver_RxCallback	4

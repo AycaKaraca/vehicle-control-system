@@ -1,0 +1,7 @@
+../modules/bms/Src/bms.c:12:16:calculate_checksum	2
+../modules/bms/Src/bms.c:20:13:parse_bms_packet	1
+../modules/bms/Src/bms.c:36:6:BMS_Init	1
+../modules/bms/Src/bms.c:43:6:BMS_Process	5
+../modules/bms/Src/bms.c:68:6:BMS_GetData	2
+../modules/bms/Src/bms.c:76:6:BMS_IsCommunicationOK	1
+../modules/bms/Src/bms.c:80:6:BMS_RxCallback	5

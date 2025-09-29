@@ -1,0 +1,7 @@
+../modules/bms/Src/bms.c:12:16:calculate_checksum	24	static
+../modules/bms/Src/bms.c:20:13:parse_bms_packet	32	static
+../modules/bms/Src/bms.c:36:6:BMS_Init	16	static
+../modules/bms/Src/bms.c:43:6:BMS_Process	16	static
+../modules/bms/Src/bms.c:68:6:BMS_GetData	16	static
+../modules/bms/Src/bms.c:76:6:BMS_IsCommunicationOK	4	static
+../modules/bms/Src/bms.c:80:6:BMS_RxCallback	16	static

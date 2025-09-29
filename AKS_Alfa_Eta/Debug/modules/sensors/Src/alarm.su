@@ -1,0 +1,8 @@
+../modules/sensors/Src/alarm.c:12:20:alarm_hw_write	16	static
+../modules/sensors/Src/alarm.c:24:6:Alarm_Init	8	static
+../modules/sensors/Src/alarm.c:35:6:Alarm_Set	16	static
+../modules/sensors/Src/alarm.c:47:6:Alarm_IsOn	4	static
+../modules/sensors/Src/alarm.c:53:6:Alarm_StartTimed	16	static
+../modules/sensors/Src/alarm.c:67:6:Alarm_Stop	8	static
+../modules/sensors/Src/alarm.c:74:6:Alarm_IsActive	4	static
+../modules/sensors/Src/alarm.c:79:6:Alarm_Process	16	static

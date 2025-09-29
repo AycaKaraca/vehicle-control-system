@@ -1,0 +1,7 @@
+../modules/sensors/Src/sensors.c:8:20:fan_hw_write	2
+../modules/sensors/Src/sensors.c:15:13:enable_gpio_clock	9
+../modules/sensors/Src/sensors.c:43:6:Sensors_Init	1
+../modules/sensors/Src/sensors.c:61:6:Sensors_ProcessTemp	7
+../modules/sensors/Src/sensors.c:84:6:Sensors_ProcessVehicle	2
+../modules/sensors/Src/sensors.c:90:6:Sensors_ForceFan	2
+../modules/sensors/Src/sensors.c:98:6:Sensors_IsFanOn	1

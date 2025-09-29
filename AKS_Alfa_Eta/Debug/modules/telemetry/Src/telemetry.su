@@ -1,0 +1,4 @@
+../modules/telemetry/Src/telemetry.c:26:16:calculate_checksum	24	static
+../modules/telemetry/Src/telemetry.c:36:6:Telemetry_Init	16	static
+../modules/telemetry/Src/telemetry.c:42:6:Telemetry_SendData	40	static
+../modules/telemetry/Src/telemetry.c:95:6:Telemetry_TxCpltCallback	16	static

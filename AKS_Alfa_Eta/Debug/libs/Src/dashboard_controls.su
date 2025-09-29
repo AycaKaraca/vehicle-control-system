@@ -1,0 +1,9 @@
+../libs/Src/dashboard_controls.c:221:19:NEX_Init	16	static
+../libs/Src/dashboard_controls.c:238:19:NEX_Bind	16	static
+../libs/Src/dashboard_controls.c:259:19:NEX_Refresh	16	static
+../libs/Src/dashboard_controls.c:388:19:NEX_Handshake	32	static
+../libs/Src/dashboard_controls.c:412:13:Send_Nextion_Command	16	static
+../libs/Src/dashboard_controls.c:426:13:Send_String_To_Nextion	24	static
+../libs/Src/dashboard_controls.c:442:13:Send_Nextion_Int	40	static
+../libs/Src/dashboard_controls.c:470:26:Send_Nextion_Progress_Bar	40	static
+../libs/Src/dashboard_controls.c:498:13:Command_Terminator	8	static
